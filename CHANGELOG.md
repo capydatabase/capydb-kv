@@ -7,6 +7,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [2.1.0] - 2026-11-29
+
 ### Added
 
 - `LICENSE` with the MIT license text (the package was already declared MIT); it now ships in the
@@ -71,7 +73,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Plaintext `http://` endpoints are refused unless `allowInsecureHttp` is set —
   the token is a bearer credential sent on every request.
 
-[Unreleased]: https://github.com/capydatabase/capydb-kv/compare/v2.0.2...HEAD
+[Unreleased]: https://github.com/capydatabase/capydb-kv/compare/v2.1.0...HEAD
+[2.1.0]: https://github.com/capydatabase/capydb-kv/compare/v2.0.2...v2.1.0
 [2.0.2]: https://github.com/capydatabase/capydb-kv/compare/v2.0.1...v2.0.2
 [2.0.1]: https://github.com/capydatabase/capydb-kv/compare/v2.0.0...v2.0.1
 [2.0.0]: https://github.com/capydatabase/capydb-kv/compare/v1.0.0...v2.0.0
