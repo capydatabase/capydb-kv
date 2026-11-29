@@ -7,12 +7,6 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
-### Changed
-
-- Dev tooling: oxlint 1.93, oxfmt 0.78, pnpm 12.20.0. No runtime change.
-- Dev tooling: oxlint 1.94, oxfmt 0.79, `typescript@next` 7.1.0-dev.20261117.1, pnpm 12.21.0. No
-  runtime change.
-
 ### Added
 
 - `LICENSE` with the MIT license text (the package was already declared MIT); it now ships in the
@@ -20,15 +14,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Changed
 
-- Dev tooling: oxlint 1.86.0 (was 1.85.0) and oxfmt 0.71.0 (was 0.70.0); `packageManager` is
-  `pnpm@11.28.2` (was `pnpm@11.28.0`). No runtime change.
-- Dev tooling: vitest 5.0.3 (was 5.0.2), lefthook 2.1.15 (was 2.1.14) and `typescript@next`
-  7.1.0-dev.20260930.4 (was 7.1.0-dev.20260929.1). No runtime change.
-- Dev tooling: oxlint 1.89.0, oxfmt 0.74.0, tsdown 0.23.1, vitest 5.0.5, lefthook 2.2.2,
-  commitlint 21.2.4, `@types/node` 26.6.5 and `typescript@next` 7.1.0-dev.20261022.1;
-  `packageManager` is `pnpm@11.28.11` and `engines.node` is `>=24.22.2`. No runtime change.
-- Dev tooling: vitest 5.1.1, `typescript@next` 7.1.0-dev.20261120.1, tsdown's rolldown 1.3.3;
-  `packageManager` is `pnpm@12.22.0` and `engines.node` is `>=24.22.3`. No runtime change.
+- The `@upstash/redis` peer range is `>=1.41 <2` (was `>=1.34.0 <2`), and `engines.node` is
+  `>=24.22.3` (was `>=24.21.0`).
+- Dev tooling: oxlint 1.95, oxfmt 0.80, vitest 5.1.2, tsdown 0.23, lefthook 2.2.4, commitlint 21.3,
+  `@types/node` 26.6.11, `typescript@next` 7.1; `packageManager` is `pnpm@12.24.0`. No runtime
+  change.
 
 ## [2.0.2] - 2026-09-26
 
