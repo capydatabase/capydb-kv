@@ -13,7 +13,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Changed
 
-- Dev tooling: lefthook 2.3, oxfmt 0.82, oxlint 1.97, tsdown 0.23.10, pnpm 12.29.0; `engines.node` is `>=24.24.0`. No runtime change.
+- Dev tooling: lefthook 2.3, oxfmt 0.84, oxlint 1.99, tsdown 0.23.11, pnpm 12.30.1; `engines.node` is `>=24.24.0`. No runtime change.
 
 ## [2.1.0] - 2026-11-29
 
