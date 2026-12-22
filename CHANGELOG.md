@@ -11,6 +11,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 - Automated test suite (vitest), the vitest dev dependency, and the CI test step.
 
+### Changed
+
+- Dev tooling: lefthook 2.3, oxfmt 0.82, oxlint 1.97, tsdown 0.23.10, pnpm 12.29.0; `engines.node` is `>=24.24.0`. No runtime change.
+
 ## [2.1.0] - 2026-11-29
 
 ### Added
